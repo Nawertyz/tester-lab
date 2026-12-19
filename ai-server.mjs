@@ -2,7 +2,7 @@ import http from 'node:http';
 import {readFileSync} from 'node:fs';
 import {timingSafeEqual,createHash} from 'node:crypto';
 const html=readFileSync(new URL('./index.html',import.meta.url),'utf8');
-const start=html.indexOf('const recallBank='),mid=html.indexOf(',practiceBank=',start),end=html.indexOf(';\nfunction',mid);
+const start=html.indexOf('const recallBank='),mid=html.indexOf(',practiceBank=',start),end=html.indexOf(';\n',mid);
 const recall=JSON.parse(html.slice(start+'const recallBank='.length,mid));
 const practice=JSON.parse(html.slice(mid+',practiceBank='.length,end));
 const lessons=JSON.parse(html.slice(html.indexOf('const lessons=')+14,html.indexOf(';\nconst esc=')));
