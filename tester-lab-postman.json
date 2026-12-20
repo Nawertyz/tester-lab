@@ -1,0 +1,71 @@
+{
+  "info": {
+    "name": "Tester Lab V20 - HTTP thật với Postman Echo",
+    "description": "Chỉ dữ liệu giả; Echo không ghi đơn hàng hay DB. Học GET, POST, variables và assertions.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "https://postman-echo.com"
+    }
+  ],
+  "item": [
+    {
+      "name": "GET - Query parameter",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{baseUrl}}/get?topic=api"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('Topic api', () => pm.expect(b.args.topic).to.eql('api'));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "POST - JSON body",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/post",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"productId\": 1,\n  \"quantity\": 2\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Status 200', () => pm.response.to.have.status(200));",
+              "const b = pm.response.json();",
+              "pm.test('JSON quantity', () => pm.expect(b.json.quantity).to.eql(2));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

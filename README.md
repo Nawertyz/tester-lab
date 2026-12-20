@@ -1,9 +1,9 @@
-# Tester Lab V19
+# Tester Lab V20
 
-Website học Manual Tester Intern: 18 bài chính, SQL/Git, 360 câu luyện tập, 5 Mini Test (20 trắc nghiệm + 5 tự luận mỗi đề), Final Test (50 + 10). Có ví dụ và 8 bài tự luyện theo tài liệu Kiến thức nền cho Manual Tester.
+Website học Manual Tester Intern: 20 bài chính, SQL/Git/API, 400 câu luyện tập, 5 Mini Test (20 trắc nghiệm + 5 tự luận mỗi đề), Final Test (50 + 10). Có ví dụ và 8 bài tự luyện theo tài liệu Kiến thức nền cho Manual Tester.
 
 ## Sử dụng
-- Website: https://tester-lab.onrender.com/?v=19
+- Website: https://tester-lab.onrender.com/?v=20
 - Học lý thuyết, luyện trắc nghiệm từng câu, ôn tự luận và làm bài kiểm tra.
 - AI chấm tự luận theo thang 10, trả nhận xét và đáp án tham khảo. Nhập mã truy cập riêng; tùy chọn ghi nhớ phiên 30 ngày.
 - Bài làm lưu trong bộ nhớ trình duyệt, không đồng bộ giữa thiết bị. V19 giữ nguyên tiến độ và bài kiểm tra đang làm; lựa chọn trắc nghiệm đã lưu được tự chuyển sang thứ tự phương án mới.
@@ -41,3 +41,8 @@ Trên Render:
 ## Thay đổi bản V19
 - Xáo trộn bốn phương án độc lập theo từng câu, không ép số đáp án đúng A/B/C/D bằng nhau. Thứ tự ổn định khi tải lại để tránh đổi đáp án giữa chừng.
 - Chuyển đổi lựa chọn đã lưu từ V16 hoặc V17/V18 theo nội dung phương án; giữ nguyên điểm và bài tự luận.
+
+## V20 — API & Postman
+- Hai bài API và Postman đưa vào chương trình chính (18–19); bài tổng hợp là 20. 20 MCQ/bài, 12 câu tự luận và 7 bài thực hành mới.
+- Mini Test 4 và Final Test có mã đề mới (106,107) để không chấm sai bài cũ; bài kiểm tra cũ và tiến độ học vẫn lưu trong localStorage, không hiển thị hai đề cũ trong lộ trình mới.
+- Import `tester-lab-postman.json` vào Postman để gửi HTTP thật đến Postman Echo. Echo không lưu đơn hàng; API lab nội bộ vẫn là mô phỏng. Tài liệu https://learning.postman.com/docs/reference/developer-resources/echo-api.
